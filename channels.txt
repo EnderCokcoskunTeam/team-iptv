@@ -1,0 +1,32 @@
+# KİŞİSEL KANAL LİSTEM
+
+# Türkiye
+NOW.tr@SD | NOW | Haber
+TRT1.tr@SD | TRT 1 | Ulusal
+ATV.tr@SD | ATV | Ulusal
+KanalD.tr@SD | Kanal D | Ulusal
+
+# Haber
+CNNturk.tr@SD | CNN Türk | Haber
+Haberturk.tr@SD | Habertürk | Haber
+AHaber.tr@SD | A Haber | Haber
+EuroStar.tr@SD | Euro Star | Haber
+
+# Spor
+FBTV.tr@SD | FB TV | Spor
+Eurosport1.fr@Turkiye | Eurosport 1 | Spor
+Eurosport2.fr@Turkiye | Eurosport 2 | Spor
+beINSports1Turk.tr@SD | Bein Sport 1 | Spor
+beINSports2Turk.tr@SD | Bein Sport 2 | Spor
+beINSports3Turk.tr@SD | Bein Sport 3 | Spor
+beINSports4Turk.tr@SD | Bein Sport 4 | Spor
+TRTspor.tr@SD | TRT Spor | Spor
+ASpor.tr@SD | A Spor | Spor
+HTSporTV.tr@SD | Haberturk Spor | Spor
+BricveSatrancTV.tr@SD | Briç ve Satranç TV | Spor
+
+
+# Yabancı Kaynak Türkçe
+BBCFirst.uk@Turkiye | BBC First | Yabancı Kaynak Türkçe
+
+
