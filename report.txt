@@ -1,7 +1,7 @@
 IPTV GUNCELLEME RAPORU
 ======================
-Secilen kanal: 29
-Olusturulan kanal: 25
+Secilen kanal: 34
+Olusturulan kanal: 30
 Eksik kanal: 4
 
 KAYNAK RAPORU:
@@ -15,6 +15,7 @@ Ulusal: 8
 Haber: 4
 Spor: 12
 Yabancı: 1
+Müzik: 5
 
 YAYIN KONTROLLERI:
 NOW | Ulusal | OZEL | HTTP 200
@@ -42,6 +43,11 @@ Haberturk Spor | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 
 Briç ve Satranç TV | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
 TiviBu Spor | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
 BBC First | Yabancı | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+Bridge Classic | Müzik | https://iptv-org.github.io/iptv/index.m3u | Kontrol edilemedi: URLError
+Bridge Jazz | Müzik | https://iptv-org.github.io/iptv/index.m3u | HTTP 403
+Classica | Müzik | https://iptv-org.github.io/iptv/index.m3u | HTTP 200
+MTV Classic BR | Müzik | https://iptv-org.github.io/iptv/index.m3u | HTTP 200
+MTV Classic CA | Müzik | https://iptv-org.github.io/iptv/index.m3u | HTTP 200
 
 ESLESMEYEN KANALLAR:
 TRT 3
