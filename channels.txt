@@ -34,9 +34,15 @@ HTSporTV.tr@SD | Haberturk Spor | Spor
 BricveSatrancTV.tr@SD | Briç ve Satranç TV | Spor
 TivibuSpor.tr@SD | TiviBu Spor | Spor
 
-
 # Yabancı Kaynak Türkçe
 BBCFirst.uk@Turkiye | BBC First | Yabancı
+
+# Müzik
+BRIDGEClassic.ru@SD | Bridge Classic | Müzik
+BRIDGEJazz.ru@SD | Bridge Jazz | Müzik
+Classica.us@SD | Classica | Müzik
+MTVClassic.us@BR | MTV Classic BR | Müzik
+MTVClassic.us@CA | MTV Classic CA | Müzik
 
 
 
