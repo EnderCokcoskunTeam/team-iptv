@@ -1,15 +1,15 @@
 # KİŞİSEL KANAL LİSTEM
 
 # Ulusal
-NOW.tr@SD | NOW | Ulusal
+NOW.tr@SD | NOW | Ulusal | https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
 TRT1.tr@HD | TRT 1 | Ulusal
 TRT2.tr@SD | TRT 2 | Ulusal
-TRT3.tr@SD | TRT 2 | Ulusal
+TRT3.tr@SD | TRT 3 | Ulusal
 ATV.tr@SD | ATV | Ulusal
 KanalD.tr@SD | Kanal D | Ulusal
-TV8.tr@SD | Kanal D | Ulusal
-ShowTV.tr@SD | Kanal D | Ulusal
-StarTV.tr@SD | Kanal D | Ulusal
+TV8.tr@SD | TV 8 | Ulusal
+ShowTV.tr@SD | Show | Ulusal
+StarTV.tr@SD | Star | Ulusal
 
 # Haber
 CNNturk.tr@SD | CNN Türk | Haber
@@ -37,5 +37,6 @@ TivibuSpor.tr@SD | TiviBu Spor | Spor
 
 # Yabancı Kaynak Türkçe
 BBCFirst.uk@Turkiye | BBC First | Yabancı
+
 
 
