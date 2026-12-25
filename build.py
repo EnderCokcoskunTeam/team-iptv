@@ -1,4 +1,3 @@
-```python
 import re
 import urllib.request
 import urllib.error
@@ -277,4 +276,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-```
+
