@@ -1,12 +1,12 @@
+```python
 import re
 import urllib.request
 import urllib.error
 from pathlib import Path
 from collections import Counter
 
-SOURCE = "https://iptv-org.github.io/iptv/countries/tr.m3u"
-
 CHANNELS_FILE = Path("channels.txt")
+SOURCES_FILE = Path("sources.txt")
 OUTPUT_FILE = Path("playlist.m3u")
 REPORT_FILE = Path("report.txt")
 
@@ -17,7 +17,7 @@ def download(url):
         headers={"User-Agent": "Mozilla/5.0"}
     )
 
-    with urllib.request.urlopen(req, timeout=40) as response:
+    with urllib.request.urlopen(req, timeout=60) as response:
         return response.read().decode("utf-8")
 
 
@@ -90,12 +90,27 @@ def parse_source(source):
                 break
 
         if stream:
-            result[channel_id] = {
+            result.setdefault(channel_id, {
                 "logo": logo,
                 "stream": stream
-            }
+            })
 
     return result
+
+
+def load_sources():
+    sources = []
+
+    for line in SOURCES_FILE.read_text(
+        encoding="utf-8"
+    ).splitlines():
+
+        line = line.strip()
+
+        if line and not line.startswith("#"):
+            sources.append(line)
+
+    return sources
 
 
 def check_stream(url):
@@ -125,22 +140,58 @@ def check_stream(url):
 
 def main():
 
-    print("Kaynak liste indiriliyor...")
-
-    source = download(SOURCE)
-
-    print("Kanallar okunuyor...")
+    print("Kanal seçimleri okunuyor...")
 
     selected = parse_channels()
-    available = parse_source(source)
+    sources = load_sources()
+
+    available = {}
+    source_report = []
+
+    print(f"{len(sources)} kaynak bulundu.")
+
+    # Bütün kaynakları sırayla tara
+    for index, source_url in enumerate(sources, 1):
+
+        print(f"Kaynak {index}/{len(sources)} indiriliyor...")
+
+        try:
+            source_data = download(source_url)
+            parsed = parse_source(source_data)
+
+            new_count = 0
+
+            for channel_id, data in parsed.items():
+
+                if channel_id not in available:
+                    available[channel_id] = {
+                        **data,
+                        "source": source_url
+                    }
+                    new_count += 1
+
+                else:
+                    # İlk kaynağın yayın adresini koru.
+                    # Ancak logo eksikse sonraki kaynaktan tamamla.
+                    if not available[channel_id]["logo"] and data["logo"]:
+                        available[channel_id]["logo"] = data["logo"]
+
+            source_report.append(
+                f"OK | {source_url} | {len(parsed)} kanal | {new_count} yeni"
+            )
+
+        except Exception as e:
+
+            source_report.append(
+                f"HATA | {source_url} | {type(e).__name__}: {e}"
+            )
+
+    print(f"Toplam {len(available)} farklı kanal bulundu.")
 
     output = ["#EXTM3U"]
     report = []
-
     categories = Counter()
-
     missing = []
-    duplicate_count = 0
 
     for channel_id, channel in selected.items():
 
@@ -149,13 +200,13 @@ def main():
         name = channel["name"]
         group = channel["group"]
 
-        # Özel bağlantı varsa her zaman onu kullan
+        # Özel bağlantı her zaman önceliklidir.
         if channel["override"]:
             stream = channel["override"]
-            source_type = "ÖZEL"
+            source_type = "OZEL"
         else:
             stream = source_channel.get("stream", "")
-            source_type = "KAYNAK"
+            source_type = source_channel.get("source", "KAYNAK")
 
         if not stream:
             missing.append(name)
@@ -163,14 +214,13 @@ def main():
 
         logo = source_channel.get("logo", "")
 
-        entry = (
+        output.append(
             f'#EXTINF:-1 '
             f'tvg-id="{channel_id}" '
             f'tvg-logo="{logo}" '
             f'group-title="{group}",{name}'
         )
 
-        output.append(entry)
         output.append(stream)
 
         categories[group] += 1
@@ -187,13 +237,20 @@ def main():
     )
 
     summary = [
-        "IPTV GÜNCELLEME RAPORU",
+        "IPTV GUNCELLEME RAPORU",
         "======================",
-        f"Seçilen kanal: {len(selected)}",
-        f"Oluşturulan kanal: {sum(categories.values())}",
+        f"Secilen kanal: {len(selected)}",
+        f"Olusturulan kanal: {sum(categories.values())}",
         f"Eksik kanal: {len(missing)}",
         "",
-        "KATEGORİLER:"
+        "KAYNAK RAPORU:"
+    ]
+
+    summary.extend(source_report)
+
+    summary += [
+        "",
+        "KATEGORILER:"
     ]
 
     for group, count in categories.items():
@@ -201,10 +258,10 @@ def main():
 
     summary += [
         "",
-        "YAYIN KONTROLLERİ:",
+        "YAYIN KONTROLLERI:",
         *report,
         "",
-        "EŞLEŞMEYEN KANALLAR:"
+        "ESLESMEYEN KANALLAR:"
     ]
 
     summary.extend(missing or ["Yok"])
@@ -215,9 +272,9 @@ def main():
     )
 
     print("\n".join(summary))
-
-    print("\nPlaylist oluşturuldu!")
+    print("\nPlaylist olusturuldu!")
 
 
 if __name__ == "__main__":
     main()
+```
