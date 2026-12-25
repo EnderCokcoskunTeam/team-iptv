@@ -1,0 +1,50 @@
+IPTV GUNCELLEME RAPORU
+======================
+Secilen kanal: 29
+Olusturulan kanal: 25
+Eksik kanal: 4
+
+KAYNAK RAPORU:
+OK | https://iptv-org.github.io/iptv/countries/tr.m3u | 172 kanal | 172 yeni
+OK | https://iptv-org.github.io/iptv/languages/tur.m3u | 179 kanal | 22 yeni
+OK | https://iptv-org.github.io/iptv/index.m3u | 11484 kanal | 11290 yeni
+OK | https://iptv-org.github.io/iptv/categories/music.m3u | 772 kanal | 0 yeni
+
+KATEGORILER:
+Ulusal: 8
+Haber: 4
+Spor: 12
+Yabancı: 1
+
+YAYIN KONTROLLERI:
+NOW | Ulusal | OZEL | HTTP 200
+TRT 1 | Ulusal | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+TRT 2 | Ulusal | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 403
+ATV | Ulusal | https://iptv-org.github.io/iptv/countries/tr.m3u | Kontrol edilemedi: TimeoutError
+Kanal D | Ulusal | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+TV 8 | Ulusal | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+Show | Ulusal | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+Star | Ulusal | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+NTV | Haber | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+A Haber | Haber | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+Euro Star | Haber | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+KRT | Haber | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+FB TV | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+Eurosport 1 | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 503
+Eurosport 2 | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | Kontrol edilemedi: URLError
+Bein Sport 1 | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+Bein Sport 2 | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+Bein Sport 3 | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+Bein Sport 4 | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+TRT Spor Yıldız | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+A Spor | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+Haberturk Spor | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+Briç ve Satranç TV | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+TiviBu Spor | Spor | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+BBC First | Yabancı | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+
+ESLESMEYEN KANALLAR:
+TRT 3
+CNN Türk
+Habertürk
+TRT Spor
