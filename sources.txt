@@ -2,3 +2,4 @@ https://iptv-org.github.io/iptv/countries/tr.m3u
 https://iptv-org.github.io/iptv/languages/tur.m3u
 https://iptv-org.github.io/iptv/index.m3u
 https://iptv-org.github.io/iptv/categories/music.m3u
+https://iptv-org.github.io/iptv/categories/sports.m3u
