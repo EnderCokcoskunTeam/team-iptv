@@ -34,15 +34,49 @@ HTSporTV.tr@SD | Haberturk Spor | Spor
 BricveSatrancTV.tr@SD | Briç ve Satranç TV | Spor
 TivibuSpor.tr@SD | TiviBu Spor | Spor
 
+
 # Yabancı Kaynak Türkçe
 BBCFirst.uk@Turkiye | BBC First | Yabancı
 
 # Müzik
-BRIDGEClassic.ru@SD | Bridge Classic | Müzik
-BRIDGEJazz.ru@SD | Bridge Jazz | Müzik
-Classica.us@SD | Classica | Müzik
-MTVClassic.us@BR | MTV Classic BR | Müzik
-MTVClassic.us@CA | MTV Classic CA | Müzik
+CaliforniaMusicChannel.us@SD | CaliforniaMusicChannel | Müzik
+CMCUSACountryMusicChannel.us@SD | CMC CountryMusicChannel| Müzik
+ConcertChannel.us@SD | ConcertChannel | Müzik
+CoolFM989.aw@SD | CoolFM989 | Müzik
+LosAngelesTVRadio.py@SD | LosAngeles TV | Müzik
+LRTKlasika.lt@SD | Lrt Klasika | Müzik
+MCMPop.fr@SD | MCM POP FR | Müzik
+MCMTop.fr@SD | MCM TOP FR | Müzik
+MegaBox.ni@SD | MegaBox | Müzik
+Melody.fr@SD | Melody | Müzik
+Mezzo.fr@SD | Mezzo | Müzik
+MTVLive.us@SD | MTV Live | Müzik
+Number1TV.tr@SD | Number1 TV | Müzik
+PowerLove.tr@SD | PowerLove | Müzik
+PowerTurkAkustik.tr@SD | PowerTürk Akustik | Müzik
+PowerTurkSlow.tr@SD | PowerTürk Slow | Müzik
+PowerTurkTaptaze.tr@SD | PowerTürk Taptaze | Müzik
+QelloConcertsbyStingray.ca@SD | Qello Concert | Müzik
+RTL1025Best.it@SD | RTL Best | Müzik
+RTL1025TV.it@SD | RTL | Müzik
+RTL1025BroSis.it@SD | RTL Brosis | Müzik
+RTL1025Caliente.it@SD | RTL Caliente | Müzik
+RTL1025Napule.it@SD | RTL Napule| Müzik
+RTL1025Traffic.it@SD | RTL Trafik | Müzik
+RTLGold.lu@SD | RTL Gold | Müzik
+StingrayAlternative.ca@SD | Stingray Alternative | Müzik
+StingrayCityscapes.ca@HD | Stingray City | Müzik
+StingrayClassicRock.ca@SD | Stingray Rock | Müzik
+StingrayClassica.ca@SD | Stingray Classic | Müzik
+StingrayCozyCafe.ca@HD | Stingray CozyCafe | Müzik
+StingrayDJAZZ.ca@SD | Stingray DJazz | Müzik
+StingrayEasyListening.ca@SD | Stingray Easy | Müzik
+
+
+
+
+
+
 
 
 
