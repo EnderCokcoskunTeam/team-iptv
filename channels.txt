@@ -33,6 +33,32 @@ ASpor.tr@SD | A Spor | Spor
 HTSporTV.tr@SD | Haberturk Spor | Spor
 BricveSatrancTV.tr@SD | Briç ve Satranç TV | Spor
 TivibuSpor.tr@SD | TiviBu Spor | Spor
+beINSports1.qa@MENA | Bein Sport Qa01 | Spor
+beINSports2.qa@MENA | Bein Sport Qa02 | Spor
+beINSports3.qa@MENA | Bein Sport Qa03 | Spor
+beINSports4.qa@MENA | Bein Sport Qa04 | Spor
+beINSports5.qa@MENA | Bein Sport Qa05 | Spor
+beINSports6.qa@MENA | Bein Sport Qa06 | Spor
+beINSports7.qa@MENA | Bein Sport Qa07 | Spor
+beINSports8.qa@MENA | Bein Sport Qa08 | Spor
+beINSports1.qa@France | Bein Sport Fr01 | Spor
+beINSports2.qa@France | Bein Sport Fr02 | Spor
+beINSports.qa@MENA | Bein Sport Qa | Spor
+beINSportsEnglish1.qa@SD | Bein Sport EnO1 | Spor
+beINSportsEnglish2.qa@SD | Bein Sport EnO2 | Spor
+beINSportsNews.qa@SD | Bein Sport News | Spor
+beINSportsUSA.qa@SD | Bein Sport USA | Spor
+beINSportsXtra.qa@SD | Bein Sport Xtra | Spor
+beINSportsXtra1.qa@SD | Bein Sport XtraO1 | Spor
+beINSportsXtra2.qa@SD | Bein Sport XtraO2 | Spor
+beINSportsXtra3.qa@SD | Bein Sport XtraO3 | Spor
+beINSportsXtra4.qa@SD | Bein Sport XtraO4 | Spor
+beINSportsXtra5.qa@SD | Bein Sport XtraO5 | Spor
+beINSportsXtra6.qa@SD | Bein Sport XtraO6 | Spor
+beINSportsXtra7.qa@SD | Bein Sport XtraO7 | Spor
+beINSportsXtra8.qa@SD | Bein Sport XtraO8 | Spor
+beINSportsXtra9.qa@SD | Bein Sport XtraO9 | Spor
+
 
 
 # Yabancı Kaynak Türkçe
