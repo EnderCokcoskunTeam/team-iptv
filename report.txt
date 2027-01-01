@@ -1,7 +1,7 @@
 IPTV GUNCELLEME RAPORU
 ======================
-Secilen kanal: 86
-Olusturulan kanal: 57
+Secilen kanal: 162
+Olusturulan kanal: 133
 Yedek yayin: 0
 Eksik kanal: 29
 EPG: https://epg.kanya.io/us/guide.xml.gz
@@ -16,7 +16,7 @@ OK | https://iptv-org.github.io/iptv/index.m3u | 11206 kanal | 9804 yeni
 KATEGORILER:
 Ulusal: 8
 Haber: 5
-Spor: 12
+Spor: 88
 Yabancı: 1
 Müzik: 31
 
@@ -46,12 +46,88 @@ TiviBu Spor | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countr
 Bein Sport Qa02 | Spor | FEED-FARKI (beINSports2.qa@France) | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
 Bein Sport Fr02 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
 Bein Sport EnO2 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
+Bein Sport USXtra | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+ESPN (Brazil) | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | Kontrol edilemedi: URLError
+ESPN (United States) | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+ESPN (United States) | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+ESPN 2 HD | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+ESPN 2 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+ESPN 2 Latin America Argentina | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
+ESPN 2 Latin America Colombia | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+ESPN 3 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | Kontrol edilemedi: URLError
+ESPN 3 Latin America Argentin | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
+ESPN 3 Latin America | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+ESPN 4 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | Kontrol edilemedi: URLError
+ESPN 4 Latin America | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+ESPN 5 Latin America | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
+ESPN 6 Latin America | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+ESPN 7 Latin America | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+ESPN8: The Ocho | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+ESPN Deportes | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+ESPN Latin America Argentina | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
+ESPN Latin America Colombia | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+ESPN Latin America Mexico | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
+ESPN Premium HD | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+ESPNU HD | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+Esport3 Originals | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+Esport3 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
+Eurosport 1 Bulgaria | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+Eurosport 1 Czechia | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+Eurosport 1 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+Eurosport 1 Germany | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+Eurosport 1 Hungary | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+Eurosport 1 Italy | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+Eurosport 1 Portugal | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | Kontrol edilemedi: URLError
+Eurosport 1 Romania | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | Kontrol edilemedi: URLError
+Eurosport 1 Russia | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+Eurosport 1 UK | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+Eurosport 2 Bulgaria | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+Eurosport 2 Czechia | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+Eurosport 2 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+Eurosport 2 Hungary | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+Eurosport 2 Italy | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+Eurosport 2 Portugal | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | Kontrol edilemedi: URLError
+Eurosport 2 Romania | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | Kontrol edilemedi: URLError
+Eurosport 2 Russia | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+Eurosport 2 UK | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+Eurosport 4K Czechia | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+Eurovision Sport | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+Extreme Sports Channel | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | Kontrol edilemedi: URLError
+FIFA+ | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+FIFA+ French | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+FIFA+ German | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+FIFA+ Hispanic America | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+FIFA+ Italy | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+FIFA+ Portuguese | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+FIFA+ Spain | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+FIFA+ United States | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+FIFA+ Women | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+NBA AntenaPlay | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 404
+NBA TV | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+NBC Sports NOW | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+NESN | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 404
+NFL Channel | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+NFL Network | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+NHL AntenaPlay | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+NHL Network | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+PGA Tour | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+Sky Racing 1 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
+Sky Racing 2 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
+Sky Sport F1 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
+Sky Sports 2 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | Kontrol edilemedi: URLError
+Sky Sports Main Event | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | Kontrol edilemedi: URLError
+Sky Sport Tennis | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
+Sky Sport Top Event | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
+World Poker Tour Germany | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+World Poker Tour Poland | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+World Poker Tour UK | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 200
+World Poker Tour | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 206
 BBC First | Yabancı | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
 CaliforniaMusicChannel | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
 CMC CountryMusicChannel | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
 ConcertChannel | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 200
 CoolFM989 | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
-LosAngeles TV | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | Kontrol edilemedi: TimeoutError
+LosAngeles TV | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
 Lrt Klasika | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
 MCM POP FR | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 403
 MCM TOP FR | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | Kontrol edilemedi: URLError
