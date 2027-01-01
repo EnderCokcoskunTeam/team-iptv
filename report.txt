@@ -2,14 +2,16 @@ IPTV GUNCELLEME RAPORU
 ======================
 Secilen kanal: 86
 Olusturulan kanal: 57
+Yedek yayin: 0
 Eksik kanal: 29
+EPG: https://epg.kanya.io/us/guide.xml.gz
 
 KAYNAK RAPORU:
 OK | https://iptv-org.github.io/iptv/countries/tr.m3u | 172 kanal | 172 yeni
 OK | https://iptv-org.github.io/iptv/languages/tur.m3u | 175 kanal | 19 yeni
-OK | https://iptv-org.github.io/iptv/index.m3u | 11206 kanal | 11015 yeni
-OK | https://iptv-org.github.io/iptv/categories/music.m3u | 775 kanal | 0 yeni
-OK | https://iptv-org.github.io/iptv/categories/sports.m3u | 463 kanal | 0 yeni
+OK | https://iptv-org.github.io/iptv/categories/music.m3u | 775 kanal | 758 yeni
+OK | https://iptv-org.github.io/iptv/categories/sports.m3u | 463 kanal | 453 yeni
+OK | https://iptv-org.github.io/iptv/index.m3u | 11206 kanal | 9804 yeni
 
 KATEGORILER:
 Ulusal: 8
@@ -19,63 +21,63 @@ Yabancı: 1
 Müzik: 31
 
 YAYIN KONTROLLERI:
-NOW | Ulusal | BIREBIR | yedek: 1 | OZEL | HTTP 200
-TRT 1 | Ulusal | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
-TRT 2 | Ulusal | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 403
-ATV | Ulusal | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
-Kanal D | Ulusal | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
-TV 8 | Ulusal | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
-Show | Ulusal | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
-Star | Ulusal | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
-CNN Türk | Haber | HARF-FARKI | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
-NTV | Haber | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
-A Haber | Haber | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
-Euro Star | Haber | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
-KRT | Haber | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
-FB TV | Spor | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
-Eurosport 1 | Spor | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | Kontrol edilemedi: URLError
-Eurosport 2 | Spor | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | Kontrol edilemedi: URLError
-TRT Spor | Spor | HARF-FARKI | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 403
-TRT Spor Yıldız | Spor | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
-A Spor | Spor | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
-Haberturk Spor | Spor | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
-Briç ve Satranç TV | Spor | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
-TiviBu Spor | Spor | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
-Bein Sport Qa02 | Spor | FEED-FARKI (beINSports2.qa@France) | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 403
-Bein Sport Fr02 | Spor | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 403
-Bein Sport EnO2 | Spor | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 403
-BBC First | Yabancı | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
-CaliforniaMusicChannel | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-CMC CountryMusicChannel | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-ConcertChannel | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 200
-CoolFM989 | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-LosAngeles TV | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-Lrt Klasika | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-MCM POP FR | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 403
-MCM TOP FR | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | Kontrol edilemedi: URLError
-MegaBox | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 403
-Melody | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 200
-MTV Live | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-Number1 TV | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
-PowerLove | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
-PowerTürk Akustik | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
-PowerTürk Slow | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
-PowerTürk Taptaze | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
-Qello Concert | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-RTL Best | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-RTL | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-RTL Brosis | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-RTL Caliente | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-RTL Napule | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-RTL Trafik | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-RTL Gold | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-Stingray Alternative | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-Stingray City | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 200
-Stingray Rock | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-Stingray Classic | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-Stingray CozyCafe | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 200
-Stingray DJazz | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
-Stingray Easy | Müzik | BIREBIR | yedek: 1 | https://iptv-org.github.io/iptv/index.m3u | HTTP 206
+NOW | Ulusal | BIREBIR | yedek: 0 | OZEL | HTTP 200
+TRT 1 | Ulusal | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+TRT 2 | Ulusal | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 403
+ATV | Ulusal | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+Kanal D | Ulusal | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+TV 8 | Ulusal | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+Show | Ulusal | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+Star | Ulusal | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+CNN Türk | Haber | HARF-FARKI | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+NTV | Haber | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+A Haber | Haber | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+Euro Star | Haber | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+KRT | Haber | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+FB TV | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+Eurosport 1 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | Kontrol edilemedi: URLError
+Eurosport 2 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | Kontrol edilemedi: URLError
+TRT Spor | Spor | HARF-FARKI | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 403
+TRT Spor Yıldız | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+A Spor | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+Haberturk Spor | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+Briç ve Satranç TV | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+TiviBu Spor | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+Bein Sport Qa02 | Spor | FEED-FARKI (beINSports2.qa@France) | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
+Bein Sport Fr02 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
+Bein Sport EnO2 | Spor | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/sports.m3u | HTTP 403
+BBC First | Yabancı | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 200
+CaliforniaMusicChannel | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+CMC CountryMusicChannel | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+ConcertChannel | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 200
+CoolFM989 | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+LosAngeles TV | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | Kontrol edilemedi: TimeoutError
+Lrt Klasika | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+MCM POP FR | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 403
+MCM TOP FR | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | Kontrol edilemedi: URLError
+MegaBox | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 403
+Melody | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 200
+MTV Live | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+Number1 TV | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+PowerLove | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+PowerTürk Akustik | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+PowerTürk Slow | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+PowerTürk Taptaze | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/countries/tr.m3u | HTTP 206
+Qello Concert | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+RTL Best | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+RTL | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+RTL Brosis | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+RTL Caliente | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+RTL Napule | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+RTL Trafik | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+RTL Gold | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+Stingray Alternative | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+Stingray City | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 200
+Stingray Rock | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+Stingray Classic | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+Stingray CozyCafe | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 200
+Stingray DJazz | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
+Stingray Easy | Müzik | BIREBIR | yedek: 0 | https://iptv-org.github.io/iptv/categories/music.m3u | HTTP 206
 
 ESLESMEYEN KANALLAR:
 TRT 3 | aranan: TRT3.tr@SD | benzer: yok
