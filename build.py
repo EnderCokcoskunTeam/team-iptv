@@ -24,10 +24,9 @@ def parse_channels():
         parts = [x.strip() for x in line.split("|", 3)]
         if len(parts) < 3:
             continue
-        channel_id = parts[0]
-        if channel_id in channels:
-            raise ValueError(f"Tekrarlanan kanal ID: {channel_id}")
-        channels[channel_id] = {
+        if parts[0] in channels:
+            raise ValueError(f"Tekrarlanan kanal ID: {parts[0]}")
+        channels[parts[0]] = {
             "name": parts[1],
             "group": parts[2],
             "override": parts[3] if len(parts) > 3 else "",
@@ -36,7 +35,12 @@ def parse_channels():
 
 def parse_source(source):
     result = defaultdict(list)
+    epg_urls = []
     lines = source.splitlines()
+    if lines and lines[0].startswith("#EXTM3U"):
+        m = re.search(r'x-tvg-url="([^"]*)"', lines[0])
+        if m:
+            epg_urls = [u.strip() for u in m.group(1).split(",") if u.strip()]
     for i, line in enumerate(lines):
         if not line.startswith("#EXTINF:"):
             continue
@@ -60,7 +64,7 @@ def parse_source(source):
             result[channel_id].append(
                 {"logo": logo, "stream": stream, "headers": headers}
             )
-    return result
+    return result, epg_urls
 
 def load_sources():
     sources = []
@@ -68,14 +72,19 @@ def load_sources():
         line = line.strip()
         if line and not line.startswith("#"):
             sources.append(line)
+    # index.m3u her seyi icerir, en sona al ki ozel listeler once gelsin
+    sources.sort(key=lambda u: u.rstrip("/").endswith("index.m3u"))
     return sources
 
-def check_stream(url):
+def check_stream(entry):
+    headers = {"User-Agent": "Mozilla/5.0", "Range": "bytes=0-1023"}
+    for h in entry.get("headers", []):
+        if h.startswith("#EXTVLCOPT:http-user-agent="):
+            headers["User-Agent"] = h.split("=", 1)[1]
+        elif h.startswith("#EXTVLCOPT:http-referrer="):
+            headers["Referer"] = h.split("=", 1)[1]
     try:
-        request = urllib.request.Request(
-            url,
-            headers={"User-Agent": "Mozilla/5.0", "Range": "bytes=0-1023"},
-        )
+        request = urllib.request.Request(entry["stream"], headers=headers)
         with urllib.request.urlopen(request, timeout=15) as response:
             return f"HTTP {response.status}"
     except urllib.error.HTTPError as e:
@@ -84,16 +93,12 @@ def check_stream(url):
         return f"Kontrol edilemedi: {type(e).__name__}"
 
 def find_channel(channel_id, available, lower_map, base_map):
-    # 1. Birebir
     if channel_id in available:
         return channel_id, available[channel_id], "BIREBIR"
-    # 2. Buyuk/kucuk harf duyarsiz
     key = lower_map.get(channel_id.lower())
     if key:
         return key, available[key], "HARF-FARKI"
-    # 3. @SD/@HD/@MENA kismi olmadan ana ID
-    base = channel_id.split("@")[0].lower()
-    keys = base_map.get(base, [])
+    keys = base_map.get(channel_id.split("@")[0].lower(), [])
     if keys:
         return keys[0], available[keys[0]], f"FEED-FARKI ({keys[0]})"
     return None, [], "YOK"
@@ -104,13 +109,17 @@ def main():
     sources = load_sources()
 
     available = defaultdict(list)
+    epg_urls = []
     source_report = []
     print(f"{len(sources)} kaynak bulundu.")
 
     for index, source_url in enumerate(sources, 1):
         print(f"Kaynak {index}/{len(sources)} indiriliyor...")
         try:
-            parsed = parse_source(download(source_url))
+            parsed, epgs = parse_source(download(source_url))
+            for u in epgs:
+                if u not in epg_urls:
+                    epg_urls.append(u)
             new_count = 0
             for channel_id, entries in parsed.items():
                 if channel_id not in available:
@@ -132,47 +141,58 @@ def main():
     for k in available:
         base_map[k.split("@")[0].lower()].append(k)
 
-    output = ["#EXTM3U"]
+    header = "#EXTM3U"
+    if epg_urls:
+        header += f' x-tvg-url="{",".join(epg_urls)}"'
+    output = [header]
     rows = []
     categories = Counter()
     missing = []
+    backup_count = 0
 
     for channel_id, channel in selected.items():
         name, group = channel["name"], channel["group"]
         found_id, entries, match_type = find_channel(
             channel_id, available, lower_map, base_map
         )
-        entry = entries[0] if entries else {}
 
+        # Ana yayin + yedekler, ayni link tekrar kaydedilmez
+        playlist_entries = []
+        seen = set()
         if channel["override"]:
-            stream, headers, source_type = channel["override"], [], "OZEL"
-        else:
-            stream = entry.get("stream", "")
-            headers = entry.get("headers", [])
-            source_type = entry.get("source", "KAYNAK")
+            playlist_entries.append(
+                {"stream": channel["override"], "headers": [], "logo": "", "source": "OZEL"}
+            )
+            seen.add(channel["override"])
+        for e in entries:
+            if e["stream"] not in seen:
+                seen.add(e["stream"])
+                playlist_entries.append(e)
 
-        if not stream:
+        if not playlist_entries:
             benzer = base_map.get(channel_id.split("@")[0].lower(), [])
             missing.append(
                 f"{name} | aranan: {channel_id} | benzer: {', '.join(benzer) or 'yok'}"
             )
             continue
 
-        logo = entry.get("logo", "")
-        if not logo:
-            for e in entries:
-                if e.get("logo"):
-                    logo = e["logo"]
-                    break
+        logo = next((e["logo"] for e in entries if e.get("logo")), "")
 
-        output.append(
-            f'#EXTINF:-1 tvg-id="{found_id or channel_id}" '
-            f'tvg-logo="{logo}" group-title="{group}",{name}'
-        )
-        output.extend(headers)
-        output.append(stream)
+        for n, entry in enumerate(playlist_entries):
+            label = name if n == 0 else f"{name} (Yedek {n})" if n > 1 else f"{name} (Yedek)"
+            output.append(
+                f'#EXTINF:-1 tvg-id="{found_id or channel_id}" '
+                f'tvg-logo="{logo}" group-title="{group}",{label}'
+            )
+            output.extend(entry.get("headers", []))
+            output.append(entry["stream"])
+            if n > 0:
+                backup_count += 1
+
         categories[group] += 1
-        rows.append((name, group, source_type, match_type, len(entries), stream))
+        main_entry = playlist_entries[0]
+        rows.append((name, group, main_entry.get("source", "KAYNAK"),
+                     match_type, len(playlist_entries) - 1, main_entry))
 
     with ThreadPoolExecutor(max_workers=10) as pool:
         statuses = list(pool.map(check_stream, [r[5] for r in rows]))
@@ -189,7 +209,9 @@ def main():
         "======================",
         f"Secilen kanal: {len(selected)}",
         f"Olusturulan kanal: {sum(categories.values())}",
+        f"Yedek yayin: {backup_count}",
         f"Eksik kanal: {len(missing)}",
+        f"EPG: {', '.join(epg_urls) or 'yok'}",
         "",
         "KAYNAK RAPORU:",
         *source_report,
