@@ -27,20 +27,20 @@ beINSports1Turk.tr@SD | Bein Sport 1 | Spor
 beINSports2Turk.tr@SD | Bein Sport 2 | Spor
 beINSports3Turk.tr@SD | Bein Sport 3 | Spor
 beINSports4Turk.tr@SD | Bein Sport 4 | Spor
-TRTspor.tr@SD | TRT Spor | Spor
+TRTspor.tr@SD| TRT Spor | Spor
 TRTSporYildiz.tr@SD | TRT Spor Yıldız | Spor
 ASpor.tr@SD | A Spor | Spor
 HTSporTV.tr@SD | Haberturk Spor | Spor
 BricveSatrancTV.tr@SD | Briç ve Satranç TV | Spor
 TivibuSpor.tr@SD | TiviBu Spor | Spor
-beINSports1.qa@MENA | Bein Sport Qa01 | Spor
-beINSports2.qa@MENA | Bein Sport Qa02 | Spor
-beINSports3.qa@MENA | Bein Sport Qa03 | Spor
-beINSports4.qa@MENA | Bein Sport Qa04 | Spor
-beINSports5.qa@MENA | Bein Sport Qa05 | Spor
-beINSports6.qa@MENA | Bein Sport Qa06 | Spor
-beINSports7.qa@MENA | Bein Sport Qa07 | Spor
-beINSports8.qa@MENA | Bein Sport Qa08 | Spor
+beINSports1.qa@MENA| Bein Sport Qa01 | Spor
+beINSports2.qa@MENA| Bein Sport Qa02 | Spor
+beINSports3.qa@MENA| Bein Sport Qa03 | Spor
+beINSports4.qa@MENA| Bein Sport Qa04 | Spor
+beINSports5.qa@MENA| Bein Sport Qa05 | Spor
+beINSports6.qa@MENA| Bein Sport Qa06 | Spor
+beINSports7.qa@MENA| Bein Sport Qa07 | Spor
+beINSports8.qa@MENA| Bein Sport Qa08 | Spor
 beINSports1.qa@France | Bein Sport Fr01 | Spor
 beINSports2.qa@France | Bein Sport Fr02 | Spor
 beINSports.qa@MENA | Bein Sport Qa | Spor
