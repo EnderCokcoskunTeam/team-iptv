@@ -27,20 +27,20 @@ beINSports1Turk.tr@SD | Bein Sport 1 | Spor
 beINSports2Turk.tr@SD | Bein Sport 2 | Spor
 beINSports3Turk.tr@SD | Bein Sport 3 | Spor
 beINSports4Turk.tr@SD | Bein Sport 4 | Spor
-TRTspor.tr@SD| TRT Spor | Spor
+TRTspor.tr@SD | TRT Spor | Spor
 TRTSporYildiz.tr@SD | TRT Spor Yıldız | Spor
 ASpor.tr@SD | A Spor | Spor
 HTSporTV.tr@SD | Haberturk Spor | Spor
 BricveSatrancTV.tr@SD | Briç ve Satranç TV | Spor
 TivibuSpor.tr@SD | TiviBu Spor | Spor
-beINSports1.qa@MENA| Bein Sport Qa01 | Spor
-beINSports2.qa@MENA| Bein Sport Qa02 | Spor
-beINSports3.qa@MENA| Bein Sport Qa03 | Spor
-beINSports4.qa@MENA| Bein Sport Qa04 | Spor
-beINSports5.qa@MENA| Bein Sport Qa05 | Spor
-beINSports6.qa@MENA| Bein Sport Qa06 | Spor
-beINSports7.qa@MENA| Bein Sport Qa07 | Spor
-beINSports8.qa@MENA| Bein Sport Qa08 | Spor
+beINSports1.qa@MENA | Bein Sport Qa01 | Spor
+beINSports2.qa@MENA | Bein Sport Qa02 | Spor
+beINSports3.qa@MENA | Bein Sport Qa03 | Spor
+beINSports4.qa@MENA | Bein Sport Qa04 | Spor
+beINSports5.qa@MENA | Bein Sport Qa05 | Spor
+beINSports6.qa@MENA | Bein Sport Qa06 | Spor
+beINSports7.qa@MENA | Bein Sport Qa07 | Spor
+beINSports8.qa@MENA | Bein Sport Qa08 | Spor
 beINSports1.qa@France | Bein Sport Fr01 | Spor
 beINSports2.qa@France | Bein Sport Fr02 | Spor
 beINSports.qa@MENA | Bein Sport Qa | Spor
@@ -49,6 +49,7 @@ beINSportsEnglish2.qa@SD | Bein Sport EnO2 | Spor
 beINSportsNews.qa@SD | Bein Sport News | Spor
 beINSportsUSA.qa@SD | Bein Sport USA | Spor
 beINSportsXtra.qa@SD | Bein Sport Xtra | Spor
+beINSPORTSXTRA.us@SD | Bein Sport USXtra | Spor
 beINSportsXtra1.qa@SD | Bein Sport XtraO1 | Spor
 beINSportsXtra2.qa@SD | Bein Sport XtraO2 | Spor
 beINSportsXtra3.qa@SD | Bein Sport XtraO3 | Spor
@@ -58,7 +59,86 @@ beINSportsXtra6.qa@SD | Bein Sport XtraO6 | Spor
 beINSportsXtra7.qa@SD | Bein Sport XtraO7 | Spor
 beINSportsXtra8.qa@SD | Bein Sport XtraO8 | Spor
 beINSportsXtra9.qa@SD | Bein Sport XtraO9 | Spor
-
+ESPN.br@SD | ESPN (Brazil) | Spor
+ESPN.us@HD | ESPN (United States)  | Spor
+ESPN.us@SD | ESPN (United States) | Spor
+ESPN2.us@HD | ESPN 2 HD | Spor
+ESPN2.us@SD | ESPN 2 | Spor
+ESPN2LatinAmerica.us@Argentina | ESPN 2 Latin America Argentina | Spor
+ESPN2LatinAmerica.us@Colombia | ESPN 2 Latin America Colombia | Spor
+ESPN3.br@SD | ESPN 3 | Spor
+ESPN3LatinAmerica.us@Argentina | ESPN 3 Latin America Argentin | Spor
+ESPN3LatinAmerica.us@South | ESPN 3 Latin America | Spor
+ESPN4.br@SD | ESPN 4 | Spor
+ESPN4LatinAmerica.us@South | ESPN 4 Latin America | Spor
+ESPN5LatinAmerica.us@South | ESPN 5 Latin America | Spor
+ESPN6LatinAmerica.us@SD | ESPN 6 Latin America | Spor
+ESPN7LatinAmerica.us@SD | ESPN 7 Latin America | Spor
+ESPN8TheOcho.us@ESPN8TheOchoHD | ESPN8: The Ocho | Spor
+ESPNDeportes.us@SD | ESPN Deportes | Spor
+ESPNLatinAmerica.us@Argentina | ESPN Latin America Argentina | Spor
+ESPNLatinAmerica.us@Colombia | ESPN Latin America Colombia | Spor
+ESPNLatinAmerica.us@Mexico | ESPN Latin America Mexico | Spor
+ESPNPremium.ar@HD | ESPN Premium HD | Spor
+ESPNU.us@HD | ESPNU HD | Spor
+Esport3.es@Originals | Esport3 Originals | Spor
+Esport3.es@SD | Esport3 | Spor
+Eurosport1.fr@Bulgaria | Eurosport 1 Bulgaria | Spor
+Eurosport1.fr@Czechia | Eurosport 1 Czechia | Spor
+Eurosport1.fr@France | Eurosport 1 | Spor
+Eurosport1.fr@Germany | Eurosport 1 Germany | Spor
+Eurosport1.fr@Hungary | Eurosport 1 Hungary | Spor
+Eurosport1.fr@Italy | Eurosport 1 Italy | Spor
+Eurosport1.fr@Portugal | Eurosport 1 Portugal | Spor
+Eurosport1.fr@Romania | Eurosport 1 Romania | Spor
+Eurosport1.fr@Russia | Eurosport 1 Russia | Spor
+Eurosport1.fr@Turkiye | Eurosport 1 Turkiye | Spor
+Eurosport1.fr@UK | Eurosport 1 UK | Spor
+Eurosport2.fr@Bulgaria | Eurosport 2 Bulgaria | Spor
+Eurosport2.fr@Czechia | Eurosport 2 Czechia | Spor
+Eurosport2.fr@France | Eurosport 2 | Spor
+Eurosport2.fr@Hungary | Eurosport 2 Hungary | Spor
+Eurosport2.fr@Italy | Eurosport 2 Italy | Spor
+Eurosport2.fr@Portugal | Eurosport 2 Portugal | Spor
+Eurosport2.fr@Romania | Eurosport 2 Romania | Spor
+Eurosport2.fr@Russia | Eurosport 2 Russia | Spor
+Eurosport2.fr@Turkiye | Eurosport 2 Turkiye | Spor
+Eurosport2.fr@UK | Eurosport 2 UK | Spor
+Eurosport4KCzechia.cz@UHD | Eurosport 4K Czechia | Spor
+EurovisionSport.uk@Europe | Eurovision Sport | Spor
+ExtremeSportsChannel.ru@SD | Extreme Sports Channel | Spor
+FIFAPlus.uk@English | FIFA+ | Spor
+FIFAPlus.uk@French | FIFA+ French | Spor
+FIFAPlus.uk@German | FIFA+ German | Spor
+FIFAPlus.uk@HispanicAmerica | FIFA+ Hispanic America | Spor
+FIFAPlus.uk@Italy | FIFA+ Italy | Spor
+FIFAPlus.uk@Portuguese | FIFA+ Portuguese | Spor
+FIFAPlus.uk@Spain | FIFA+ Spain | Spor
+FIFAPlus.uk@UnitedStates | FIFA+ United States | Spor
+FIFAPlusWomen.uk@English | FIFA+ Women | Spor
+NBAAntenaPlay.ro@SD | NBA AntenaPlay | Spor
+NBATV.us@SD | NBA TV | Spor
+NBCSportsNOW.us@SD | NBC Sports NOW | Spor
+NESN.us@SD | NESN | Spor
+NFLChannel.us@SD | NFL Channel | Spor
+NFLNetwork.us@SD | NFL Network | Spor
+NHLAntenaPlay.ro@SD | NHL AntenaPlay | Spor
+NHLNetwork.us@SD | NHL Network | Spor
+PGATour.us@SD | PGA Tour | Spor
+SkyRacing1.au@SD | Sky Racing 1 | Spor
+SkyRacing2.au@SD | Sky Racing 2 | Spor
+SkySportF1.de@SD | Sky Sport F1 | Spor
+SkySportGolf.de@SD | Sky Sport Golf
+SkySportMix.de@SD | Sky Sport Mix
+SkySportNews.de@SD | Sky Sport News
+SkySports2.mx@SD | Sky Sports 2 | Spor
+SkySportsMainEvent.uk@SD | Sky Sports Main Event | Spor
+SkySportTennis.de@SD | Sky Sport Tennis | Spor
+SkySportTopEvent.de@SD | Sky Sport Top Event | Spor
+WorldPokerTour.us@Germany | World Poker Tour Germany | Spor
+WorldPokerTour.us@Poland | World Poker Tour Poland | Spor
+WorldPokerTour.us@UK | World Poker Tour UK | Spor
+WorldPokerTour.us@US | World Poker Tour | Spor
 
 
 # Yabancı Kaynak Türkçe
@@ -97,12 +177,3 @@ StingrayClassica.ca@SD | Stingray Classic | Müzik
 StingrayCozyCafe.ca@HD | Stingray CozyCafe | Müzik
 StingrayDJAZZ.ca@SD | Stingray DJazz | Müzik
 StingrayEasyListening.ca@SD | Stingray Easy | Müzik
-
-
-
-
-
-
-
-
-
