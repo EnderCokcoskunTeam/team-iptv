@@ -92,7 +92,6 @@ Eurosport1.fr@Italy | Eurosport 1 Italy | Spor
 Eurosport1.fr@Portugal | Eurosport 1 Portugal | Spor
 Eurosport1.fr@Romania | Eurosport 1 Romania | Spor
 Eurosport1.fr@Russia | Eurosport 1 Russia | Spor
-Eurosport1.fr@Turkiye | Eurosport 1 Turkiye | Spor
 Eurosport1.fr@UK | Eurosport 1 UK | Spor
 Eurosport2.fr@Bulgaria | Eurosport 2 Bulgaria | Spor
 Eurosport2.fr@Czechia | Eurosport 2 Czechia | Spor
@@ -102,7 +101,6 @@ Eurosport2.fr@Italy | Eurosport 2 Italy | Spor
 Eurosport2.fr@Portugal | Eurosport 2 Portugal | Spor
 Eurosport2.fr@Romania | Eurosport 2 Romania | Spor
 Eurosport2.fr@Russia | Eurosport 2 Russia | Spor
-Eurosport2.fr@Turkiye | Eurosport 2 Turkiye | Spor
 Eurosport2.fr@UK | Eurosport 2 UK | Spor
 Eurosport4KCzechia.cz@UHD | Eurosport 4K Czechia | Spor
 EurovisionSport.uk@Europe | Eurovision Sport | Spor
